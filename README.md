@@ -1,9 +1,9 @@
 # Shelter 12
 
-Публичная страница игры «Убежище 12»: политика конфиденциальности, на которую ссылаются
-App Store и Google Play.
+Готовый сайт игры Shelter 12 для GitHub Pages: https://vladekmarch.github.io/shelter12/
 
-Открывается по адресу https://vladekmarch.github.io/shelter12/
+Файлы здесь генерируются. Исходники лежат в `shelter12-web`: `npm run release:check`, затем
+содержимое `dist` копируется сюда.
 
-Исходный текст политики живёт в основном репозитории игры, `docs/store/privacy-policy.md`.
-Правки вносить там, сюда переносить готовый результат.
+Privacy Policy и Terms, на которые ссылаются приложение, App Store и Google Play, лежат отдельно:
+https://vladekmarch.github.io/shelter12-privacy/
