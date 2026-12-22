@@ -1,9 +1,9 @@
-# Shelter 12
+# Shelter 12 — legacy GitHub Pages address
 
-Готовый сайт игры Shelter 12 для GitHub Pages: https://vladekmarch.github.io/shelter12/
+The public website moved to https://shelter12.app/.
 
-Файлы здесь генерируются. Исходники лежат в `shelter12-web`: `npm run release:check`, затем
-содержимое `dist` копируется сюда.
+This repository keeps lightweight redirect pages at the former GitHub Pages URLs so old links and
+search-engine entries continue to work. The current website source and Cloudflare Pages deployment
+artifact are generated from the sibling `shelter12-web` project.
 
-Privacy Policy и Terms, на которые ссылаются приложение, App Store и Google Play, лежат отдельно:
-https://vladekmarch.github.io/shelter12-privacy/
+Privacy Policy and Terms remain at https://vladekmarch.github.io/shelter12-privacy/.
