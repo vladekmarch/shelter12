@@ -1105,8 +1105,8 @@ html[lang="pl"] .hero__headline {
   align-items: stretch;
   padding-top: 14px;
   border-top: 1px solid var(--line-strong);
-  grid-template-areas: "revealed revealed" "ability condition";
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "revealed" "ability";
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
 }
 
@@ -1125,12 +1125,7 @@ html[lang="pl"] .hero__headline {
   grid-area: ability;
 }
 
-.dossier-group--condition {
-  grid-area: condition;
-}
-
-.dossier-group--ability,
-.dossier-group--condition {
+.dossier-group--ability {
   display: grid;
   align-items: baseline;
   padding: 14px 14px 4px 0;
@@ -1138,20 +1133,12 @@ html[lang="pl"] .hero__headline {
   gap: 10px 14px;
 }
 
-.dossier-group--condition {
-  padding-left: 16px;
-  border-left: 1px solid var(--line);
-}
-
 .dossier-group--ability .dossier-group__label,
-.dossier-group--condition .dossier-group__label,
-.dossier-group--ability .dossier-group__note,
-.dossier-group--condition .dossier-group__note {
+.dossier-group--ability .dossier-group__note {
   margin: 0;
 }
 
-.dossier-group--ability .dossier-group__note,
-.dossier-group--condition .dossier-group__note {
+.dossier-group--ability .dossier-group__note {
   font-size: 0.84rem;
   line-height: 1.45;
 }
@@ -2893,8 +2880,8 @@ html[lang="ru"] .legal-page .document-hero h1 {
   }
 
   .dossier-map__groups {
-    grid-template-areas: "revealed revealed" "ability condition";
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "revealed" "ability";
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .basement-grid {
@@ -3279,7 +3266,7 @@ html[lang="ru"] .legal-page .document-hero h1 {
 
   .dossier-map__groups {
     padding-top: 12px;
-    grid-template-areas: "revealed" "ability" "condition";
+    grid-template-areas: "revealed" "ability";
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
   }
@@ -3292,22 +3279,19 @@ html[lang="ru"] .legal-page .document-hero h1 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .dossier-group--ability,
-  .dossier-group--condition {
+  .dossier-group--ability {
     display: block;
     padding: 16px 0;
     border-top: 1px solid var(--line);
     border-left: 0;
   }
 
-  .dossier-group--ability .dossier-group__label,
-  .dossier-group--condition .dossier-group__label {
+  .dossier-group--ability .dossier-group__label {
     margin-bottom: 7px;
     font-size: 0.78rem;
   }
 
-  .dossier-group--ability .dossier-group__note,
-  .dossier-group--condition .dossier-group__note {
+  .dossier-group--ability .dossier-group__note {
     font-size: 0.9rem;
     line-height: 1.5;
   }
@@ -3873,14 +3857,14 @@ html[lang="ru"] .legal-page .document-hero h1 {
   }
 
   .dossier-map__groups {
-    grid-template-areas: "revealed" "ability" "condition";
+    grid-template-areas: "revealed" "ability";
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 350px) {
   .dossier-map__groups {
-    grid-template-areas: "revealed" "ability" "condition";
+    grid-template-areas: "revealed" "ability";
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -3888,10 +3872,6 @@ html[lang="ru"] .legal-page .document-hero h1 {
     grid-column: auto;
   }
 
-  .dossier-group--condition {
-    padding-left: 0;
-    border-left: 0;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
